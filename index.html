@@ -2,51 +2,289 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FashionBot ร้านขายเสื้อผ้า</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FashionBot | Fashion Store</title>
 
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #fff0f5;
-      color: #633b52;
-      text-align: center;
-      padding: 30px 15px;
-    }
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    h1 {
-      color: #d85b91;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #fff8fb;
+  color: #493344;
+}
 
-    p {
-      font-size: 17px;
-    }
+header {
+  background: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px #f2dce8;
+}
 
-    df-messenger {
-      z-index: 999;
-      position: fixed;
-      bottom: 16px;
-      right: 16px;
-    }
-  </style>
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #d65b91;
+}
+
+nav a {
+  text-decoration: none;
+  color: #68465c;
+  margin-left: 22px;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 75px 8%;
+  background: linear-gradient(120deg, #ffe1ee, #f4e7ff);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 520px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #bd4d83;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  line-height: 1.9;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 390px;
+  border-radius: 25px;
+  object-fit: cover;
+}
+
+.tag {
+  color: #b64d83;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.section {
+  padding: 55px 8%;
+  text-align: center;
+}
+
+.section h2 {
+  color: #bd4d83;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #8b7182;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 5px 18px #f2dce8;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card .emoji {
+  font-size: 48px;
+  background: #fff0f6;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #a94c7b;
+  margin-bottom: 9px;
+}
+
+.card p {
+  color: #806d7b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.info {
+  margin: 20px 8% 55px;
+  padding: 35px 20px;
+  text-align: center;
+  background: #fce8f1;
+  border-radius: 25px;
+}
+
+.info h2 {
+  color: #bd4d83;
+  margin-bottom: 12px;
+}
+
+.info p {
+  line-height: 1.9;
+}
+
+footer {
+  background: #bd6590;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  line-height: 1.8;
+}
+
+df-messenger {
+  z-index: 999;
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 17px 5%;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 45px 7%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .section {
+    padding: 40px 6%;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <h1>👗 FashionBot</h1>
-  <h2>ร้านขายเสื้อผ้าออนไลน์</h2>
-  <p>ยินดีต้อนรับค่ะ 💗</p>
-  <p>สามารถพูดคุยเพื่อเลือกซื้อเสื้อผ้าได้เลยค่ะ</p>
+<header>
+  <div class="logo">♡ FashionBot</div>
+  <nav>
+    <a href="#home">หน้าแรก</a>
+    <a href="#products">สินค้า</a>
+    <a href="#contact">ติดต่อเรา</a>
+  </nav>
+</header>
 
-  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="tag">WELCOME TO FASHIONBOT ♡</div>
+    <h1>ค้นหาสไตล์ที่ใช่<br>ในแบบของคุณ</h1>
+    <p>
+      ยินดีต้อนรับสู่ FashionBot ร้านขายเสื้อผ้าออนไลน์
+      เลือกประเภทเสื้อผ้า สี และขนาดที่คุณชื่นชอบ
+      พร้อมให้ AI ช่วยรับรายการสั่งซื้อของคุณ
+    </p>
+    <p>♡ สวยได้ทุกวัน ในสไตล์ที่เป็นคุณ ♡</p>
+  </div>
 
-  <df-messenger
-    intent="WELCOME"
-    chat-title="FashionBot"
-    agent-id="d7e3b3e2-c8a3-4f54-a516-6ffa2338269f"
-    language-code="th">
-  </df-messenger>
+  <img
+    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800"
+    alt="Fashion clothing collection">
+</section>
+
+<section class="section" id="products">
+  <h2>OUR COLLECTION</h2>
+  <p class="subtitle">เลือกเสื้อผ้าที่ตรงกับสไตล์ของคุณ</p>
+
+  <div class="products">
+
+    <div class="card">
+      <div class="emoji">👕</div>
+      <h3>เสื้อยืด</h3>
+      <p>เรียบง่าย ใส่สบาย เหมาะกับทุกวัน</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">👔</div>
+      <h3>เสื้อเชิ้ต</h3>
+      <p>เพิ่มความสุภาพและความมั่นใจ</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">👖</div>
+      <h3>กางเกงยีนส์</h3>
+      <p>แฟชั่นคลาสสิกที่ไม่มีวันตกยุค</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">👗</div>
+      <h3>ชุดเดรส</h3>
+      <p>สวยหวานและโดดเด่นในทุกโอกาส</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🩷</div>
+      <h3>กระโปรง</h3>
+      <p>เติมความน่ารักให้ทุกลุค</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🧥</div>
+      <h3>เสื้อคลุม</h3>
+      <p>เพิ่มสไตล์และความอบอุ่น</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="info" id="contact">
+  <h2>♡ ให้ FashionBot ช่วยคุณเลือกสินค้า ♡</h2>
+  <p>
+    สามารถพูดคุยกับ AI Chatbot ได้ที่มุมล่างขวา<br>
+    แจ้งประเภทสินค้า สี ขนาด และจำนวนที่ต้องการ<br>
+    แล้ว FashionBot จะช่วยสรุปรายการสั่งซื้อให้ค่ะ
+  </p>
+</section>
+
+<footer>
+  <p>♡ FashionBot Online Clothing Store ♡</p>
+  <p>Thank you for visiting our store</p>
+</footer>
+
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+<df-messenger
+  intent="WELCOME"
+  chat-title="FashionBot"
+  agent-id="d7e3b3e2-c8a3-4f54-a516-6ffa2338269f"
+  language-code="th">
+</df-messenger>
 
 </body>
 </html>
