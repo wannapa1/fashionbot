@@ -9,22 +9,25 @@
   <style>
     body {
       font-family: Arial, sans-serif;
-      background-color: #fff0f5;
-      text-align: center;
-      padding: 20px;
+      background: #fff0f5;
       color: #633b52;
+      text-align: center;
+      padding: 30px 15px;
     }
 
     h1 {
       color: #d85b91;
     }
 
-    iframe {
-      display: block;
-      margin: 20px auto;
-      max-width: 100%;
-      border: none;
-      border-radius: 12px;
+    p {
+      font-size: 17px;
+    }
+
+    df-messenger {
+      z-index: 999;
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
     }
   </style>
 </head>
@@ -33,14 +36,17 @@
 
   <h1>👗 FashionBot</h1>
   <h2>ร้านขายเสื้อผ้าออนไลน์</h2>
-  <p>ยินดีต้อนรับค่ะ สามารถพูดคุยและสั่งซื้อเสื้อผ้ากับเราได้เลย 💗</p>
+  <p>ยินดีต้อนรับค่ะ 💗</p>
+  <p>สามารถพูดคุยเพื่อเลือกซื้อเสื้อผ้าได้เลยค่ะ</p>
 
-  <iframe
-    allow="microphone;"
-    width="350"
-    height="430"
-    src="https://console.dialogflow.com/api-client/demo/embedded/d7e3b3e2-c8a3-4f54-a516-6ffa2338269f">
-  </iframe>
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+  <df-messenger
+    intent="WELCOME"
+    chat-title="FashionBot"
+    agent-id="d7e3b3e2-c8a3-4f54-a516-6ffa2338269f"
+    language-code="th">
+  </df-messenger>
 
 </body>
 </html>
