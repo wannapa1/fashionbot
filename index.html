@@ -4,1013 +4,532 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ÉLÉGANCE | Luxury Fashion Boutique</title>
+<title>ÉLÉGANCE Fashion Store</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --black:#211e1b;
-  --cream:#f7f3ed;
-  --beige:#e9dfd2;
-  --gold:#aa8a60;
-  --white:#fff;
-  --text:#3b342e;
-}
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-body {
-  font-family:'Prompt',sans-serif;
-  background:#fff;
-  color:var(--text);
-}
-
-html { scroll-behavior:smooth; }
-
-button,input { font-family:inherit; }
-
-a { text-decoration:none; color:inherit; }
-
-/* ANNOUNCEMENT */
-.topbar {
-  background:var(--black);
-  color:white;
-  text-align:center;
-  padding:10px;
-  font-size:11px;
-  letter-spacing:2px;
-}
-
-/* NAVBAR */
-header {
-  background:#fff;
-  padding:18px 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  border-bottom:1px solid #eee;
-  position:sticky;
-  top:0;
-  z-index:100;
-}
-
-.logo {
-  font-family:'Playfair Display',serif;
-  font-size:30px;
-  letter-spacing:5px;
-  font-weight:600;
-}
-
-.logo span { color:var(--gold); }
-
-nav {
-  display:flex;
-  gap:30px;
-  font-size:12px;
-  letter-spacing:1px;
-}
-
-nav a:hover { color:var(--gold); }
-
-.nav-right {
-  display:flex;
-  align-items:center;
-  gap:18px;
-}
-
-.icon-btn {
-  border:0;
-  background:none;
-  font-size:19px;
-  cursor:pointer;
-  position:relative;
-}
-
-.cart-count {
-  background:var(--gold);
-  color:white;
-  font-size:10px;
-  border-radius:50%;
-  padding:2px 6px;
-  position:absolute;
-  top:-9px;
-  right:-10px;
-}
-
-/* HERO */
-.hero {
-  min-height:570px;
-  background:
-  linear-gradient(90deg,rgba(0,0,0,.48),rgba(0,0,0,.05)),
-  url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=90');
-  background-size:cover;
-  background-position:center;
-  display:flex;
-  align-items:center;
-  padding:8%;
-  color:white;
-}
-
-.hero-content { max-width:540px; }
-
-.hero-small {
-  letter-spacing:5px;
-  font-size:11px;
-  margin-bottom:20px;
-}
-
-.hero h1 {
-  font-family:'Playfair Display',serif;
-  font-size:65px;
-  line-height:1.1;
-  font-weight:500;
-}
-
-.hero p {
-  margin:20px 0 30px;
-  font-size:14px;
-  line-height:2;
-}
-
-.main-btn {
-  background:white;
-  color:var(--black);
-  padding:15px 35px;
-  border:1px solid white;
-  cursor:pointer;
-  letter-spacing:2px;
-  font-size:11px;
-  transition:.3s;
-}
-
-.main-btn:hover {
-  background:transparent;
-  color:white;
-}
-
-/* BRAND SECTION */
-.brand-section {
-  text-align:center;
-  padding:55px 5%;
-  background:var(--cream);
-}
-
-.section-label {
-  font-size:10px;
-  letter-spacing:4px;
-  color:var(--gold);
-}
-
-.brand-section h2 {
-  font-family:'Playfair Display',serif;
-  font-size:28px;
-  margin:12px 0 30px;
-}
-
-.brands {
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:65px;
-}
-
-.brands span {
-  font-family:'Playfair Display',serif;
-  font-size:21px;
-  letter-spacing:2px;
-  color:#50483f;
-}
-
-/* COLLECTION */
-.collection {
-  padding:75px 7%;
-}
-
-.section-head {
-  text-align:center;
-  margin-bottom:40px;
-}
-
-.section-head h2 {
-  font-family:'Playfair Display',serif;
-  font-size:38px;
-  font-weight:500;
-}
-
-.section-head p {
-  font-size:12px;
-  color:#888;
-  margin-top:10px;
-}
-
-/* FILTER */
-.filter-area {
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  flex-wrap:wrap;
-  margin-bottom:30px;
-}
-
-.filters {
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-}
-
-.filter-btn {
-  padding:10px 18px;
-  border:1px solid #ddd;
-  background:white;
-  cursor:pointer;
-  font-size:11px;
-  transition:.3s;
-}
-
-.filter-btn.active,
-.filter-btn:hover {
-  background:var(--black);
-  color:white;
-  border-color:var(--black);
-}
-
-.search-box {
-  border:1px solid #ddd;
-  padding:10px 15px;
-  min-width:210px;
-  outline:none;
-  font-size:12px;
-}
-
-/* PRODUCTS */
-.product-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:30px 20px;
-}
-
-.product-card {
-  position:relative;
-  background:#fff;
-}
-
-.product-image {
-  width:100%;
-  height:340px;
-  object-fit:cover;
-  background:var(--cream);
-  display:block;
-  transition:.4s;
-}
-
-.product-card:hover .product-image {
-  transform:scale(1.025);
-}
-
-.image-wrap {
-  overflow:hidden;
-  position:relative;
-}
-
-.tag {
-  position:absolute;
-  top:12px;
-  left:12px;
-  background:white;
-  padding:6px 10px;
-  font-size:9px;
-  letter-spacing:1px;
-}
-
-.favorite {
-  position:absolute;
-  top:10px;
-  right:12px;
-  background:white;
-  border:0;
-  border-radius:50%;
-  width:34px;
-  height:34px;
-  font-size:17px;
-  cursor:pointer;
-}
-
-.product-info {
-  padding:15px 3px;
-}
-
-.product-brand {
-  font-family:'Playfair Display',serif;
-  color:var(--gold);
-  font-size:11px;
-  letter-spacing:2px;
-}
-
-.product-name {
-  font-size:13px;
-  margin:6px 0;
-  font-weight:400;
-}
-
-.product-price {
-  font-size:13px;
-  font-weight:600;
-}
-
-.old-price {
-  color:#aaa;
-  text-decoration:line-through;
-  font-size:11px;
-  margin-left:8px;
-}
-
-.add-btn {
-  width:100%;
-  margin-top:12px;
-  padding:11px;
-  background:var(--black);
-  color:white;
-  border:1px solid var(--black);
-  cursor:pointer;
-  font-size:11px;
-  letter-spacing:1px;
-}
-
-.add-btn:hover {
-  background:var(--gold);
-  border-color:var(--gold);
-}
-
-/* BANNER */
-.promo {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  background:var(--cream);
-  margin:30px 7% 80px;
-  min-height:350px;
-}
-
-.promo img {
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  min-height:350px;
-}
-
-.promo-text {
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  padding:12%;
-}
-
-.promo-text h2 {
-  font-family:'Playfair Display',serif;
-  font-size:38px;
-  font-weight:500;
-  margin:15px 0;
-}
-
-.promo-text p {
-  font-size:12px;
-  line-height:2;
-  color:#777;
-  margin-bottom:25px;
-}
-
-.dark-btn {
-  background:var(--black);
-  color:white;
-  border:0;
-  padding:14px 25px;
-  cursor:pointer;
-  width:max-content;
-  font-size:11px;
-  letter-spacing:1px;
-}
-
-/* BENEFITS */
-.benefits {
-  padding:45px 7%;
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  text-align:center;
-  gap:25px;
-}
-
-.benefit-icon {
-  font-size:27px;
-  margin-bottom:12px;
-}
-
-.benefits h3 {
-  font-family:'Playfair Display',serif;
-  font-size:17px;
-  font-weight:500;
-}
-
-.benefits p {
-  font-size:11px;
-  color:#888;
-  margin-top:7px;
-}
-
-/* FOOTER */
-footer {
-  background:var(--black);
-  color:white;
-  padding:60px 7% 25px;
-}
-
-.footer-grid {
-  display:grid;
-  grid-template-columns:2fr 1fr 1fr;
-  gap:40px;
-  padding-bottom:40px;
-}
-
-.footer-logo {
-  font-family:'Playfair Display',serif;
-  font-size:30px;
-  letter-spacing:4px;
-}
-
-footer p {
-  color:#bbb;
-  font-size:11px;
-  line-height:2;
-  margin-top:15px;
-}
-
-footer h3 {
-  font-family:'Playfair Display',serif;
-  font-weight:400;
-  margin-bottom:15px;
-}
-
-.footer-bottom {
-  border-top:1px solid #49423c;
-  padding-top:20px;
-  text-align:center;
-  font-size:10px;
-  color:#aaa;
-}
-
-/* CART PANEL */
-.cart-panel {
-  position:fixed;
-  right:-420px;
-  top:0;
-  width:380px;
-  max-width:90%;
-  height:100%;
-  background:white;
-  z-index:300;
-  padding:25px;
-  box-shadow:-5px 0 25px #0002;
-  transition:.35s;
-  overflow:auto;
-}
-
-.cart-panel.open { right:0; }
-
-.cart-header {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-bottom:1px solid #eee;
-  padding-bottom:20px;
-}
-
-.cart-header h2 {
-  font-family:'Playfair Display',serif;
-}
-
-.close-btn {
-  background:none;
-  border:0;
-  font-size:25px;
-  cursor:pointer;
-}
-
-.cart-item {
-  display:flex;
-  gap:12px;
-  margin:20px 0;
-  border-bottom:1px solid #eee;
-  padding-bottom:15px;
-}
-
-.cart-item img {
-  width:75px;
-  height:90px;
-  object-fit:cover;
-}
-
-.cart-item-info { flex:1; }
-
-.cart-item-info p {
-  font-size:12px;
-  margin-bottom:6px;
-}
-
-.cart-item-info small { color:#888; }
-
-.remove-btn {
-  background:none;
-  border:0;
-  color:#a44;
-  cursor:pointer;
-  font-size:11px;
-  margin-top:8px;
-}
-
-.cart-total {
-  display:flex;
-  justify-content:space-between;
-  margin-top:25px;
-  font-weight:600;
-}
-
-.checkout-btn {
-  width:100%;
-  background:var(--black);
-  color:white;
-  border:0;
-  padding:15px;
-  margin-top:20px;
-  cursor:pointer;
-  letter-spacing:1px;
-}
-
-.overlay {
-  position:fixed;
-  inset:0;
-  background:#0006;
-  z-index:250;
-  display:none;
-}
-
-.overlay.show { display:block; }
-
-/* RESPONSIVE */
-@media(max-width:950px) {
-  .product-grid { grid-template-columns:repeat(2,1fr); }
-  nav { gap:12px; }
-}
-
-@media(max-width:650px) {
-  header { padding:15px 5%; }
-  .logo { font-size:23px; }
-  nav { display:none; }
-  .hero { min-height:480px; }
-  .hero h1 { font-size:45px; }
-  .collection { padding:55px 5%; }
-  .product-image { height:240px; }
-  .brands { gap:25px; }
-  .brands span { font-size:17px; }
-  .promo { grid-template-columns:1fr; margin:20px 5% 50px; }
-  .promo img { height:280px; }
-  .benefits { grid-template-columns:1fr; }
-  .footer-grid { grid-template-columns:1fr; }
-  .section-head h2 { font-size:30px; }
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#f7f3ed;
+ color:#292720;
+ font-family:'Noto Sans Thai',sans-serif;
+}
+.top{
+ background:#292720;
+ color:white;
+ text-align:center;
+ padding:10px;
+ font-size:12px;
+ letter-spacing:2px;
+}
+header{
+ background:#fffdfa;
+ padding:18px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #e9e3d9;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+.logo{
+ font:600 27px 'Playfair Display',serif;
+ letter-spacing:4px;
+}
+nav a{
+ text-decoration:none;
+ color:#292720;
+ margin:0 12px;
+ font-size:13px;
+}
+button{
+ cursor:pointer;
+}
+.cart-btn{
+ background:#a88a5b;
+ color:white;
+ border:0;
+ padding:10px 18px;
+}
+.hero{
+ min-height:440px;
+ margin:25px auto;
+ max-width:1200px;
+ background:
+ linear-gradient(90deg,#292720aa,#29272015),
+ url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=85')
+ center/cover;
+ display:flex;
+ align-items:center;
+ padding:55px;
+ color:white;
+}
+.hero h1{
+ font:600 60px 'Playfair Display',serif;
+ margin:15px 0;
+}
+.hero p{
+ max-width:400px;
+ line-height:1.9;
+}
+.gold-btn{
+ display:inline-block;
+ background:#a88a5b;
+ color:white;
+ padding:13px 24px;
+ text-decoration:none;
+ border:0;
+}
+section{
+ max-width:1200px;
+ margin:65px auto;
+ padding:0 20px;
+}
+.heading{
+ font:600 35px 'Playfair Display',serif;
+ margin-bottom:25px;
+}
+.tools{
+ display:flex;
+ gap:10px;
+ margin-bottom:25px;
+ flex-wrap:wrap;
+}
+.tools input,.tools select{
+ padding:12px;
+ border:1px solid #e3dbcf;
+ background:white;
+}
+.tools input{flex:1;min-width:180px}
+.products{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:22px;
+}
+.product{
+ background:#fffdfa;
+ padding-bottom:15px;
+}
+.product img{
+ width:100%;
+ aspect-ratio:3/4;
+ object-fit:cover;
+}
+.product h3{
+ font-size:14px;
+ margin:12px;
+}
+.product p{
+ margin:0 12px 12px;
+ color:#a88a5b;
+ font-weight:600;
+}
+.product button{
+ width:calc(100% - 24px);
+ margin:0 12px;
+ padding:11px;
+ background:#292720;
+ color:white;
+ border:0;
+}
+.product button:hover,.gold-btn:hover{
+ background:#806842;
+}
+.benefits{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:15px;
+ text-align:center;
+}
+.benefit{
+ background:#fffdfa;
+ padding:25px;
+}
+.benefit h3{
+ font:600 20px 'Playfair Display',serif;
+}
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:35px;
+ align-items:center;
+}
+.about img{
+ width:100%;
+}
+.about p{
+ color:#817c70;
+ line-height:2;
+}
+footer{
+ background:#292720;
+ color:white;
+ padding:40px 7%;
+ text-align:center;
+ font-size:13px;
+}
+.overlay{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#0008;
+ z-index:20;
+}
+.drawer{
+ position:fixed;
+ right:0;
+ top:0;
+ width:min(420px,100%);
+ height:100%;
+ overflow:auto;
+ background:#fffdfa;
+ z-index:21;
+ padding:25px;
+ transform:translateX(110%);
+ transition:.3s;
+}
+.drawer.open{transform:translateX(0)}
+.overlay.open{display:block}
+.drawer h2{
+ font:600 27px 'Playfair Display',serif;
+}
+.close{
+ float:right;
+ border:0;
+ background:none;
+ font-size:25px;
+}
+.cart-item{
+ display:flex;
+ gap:12px;
+ padding:15px 0;
+ border-bottom:1px solid #eee;
+}
+.cart-item img{
+ width:75px;
+ height:90px;
+ object-fit:cover;
+}
+.cart-item button{
+ border:0;
+ background:#eee5d8;
+ padding:5px 9px;
+ margin:5px 3px 0 0;
+}
+.checkout input,.checkout textarea{
+ width:100%;
+ padding:12px;
+ margin:7px 0;
+ border:1px solid #ddd;
+}
+.checkout textarea{height:80px}
+.checkout button{
+ width:100%;
+ padding:13px;
+ margin-top:10px;
+}
+.total{
+ display:flex;
+ justify-content:space-between;
+ padding:15px 0;
+ font-weight:bold;
+}
+df-messenger{
+ z-index:1000;
+ position:fixed;
+ bottom:18px;
+ right:18px;
+ --df-messenger-button-titlebar-color:#a88a5b;
+ --df-messenger-button-titlebar-font-color:white;
+ --df-messenger-chat-background-color:#fffdfa;
+ --df-messenger-font-color:#292720;
+ --df-messenger-send-icon:#a88a5b;
+ --df-messenger-user-message:#eee5d8;
+}
+@media(max-width:800px){
+ .products{grid-template-columns:repeat(2,1fr)}
+ nav{display:none}
+ .hero{margin:12px;min-height:370px;padding:25px}
+ .hero h1{font-size:43px}
+ .about{grid-template-columns:1fr}
+ .benefits{grid-template-columns:1fr}
 }
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
-  FREE SHIPPING ON ORDERS OVER ฿2,500 · NEW COLLECTION 2026
+<div class="top">
+COMPLIMENTARY SHIPPING ON ORDERS OVER ฿2,500
 </div>
 
 <header>
-  <a href="#" class="logo">ÉLÉGANCE<span>.</span></a>
-
-  <nav>
-    <a href="#home">HOME</a>
-    <a href="#collection">COLLECTION</a>
-    <a href="#new">NEW ARRIVALS</a>
-    <a href="#about">ABOUT US</a>
-  </nav>
-
-  <div class="nav-right">
-    <button class="icon-btn" onclick="openCart()">
-      ♡ <span class="cart-count" id="cartCount">0</span>
-    </button>
-    <button class="icon-btn" onclick="openCart()">🛍</button>
-  </div>
+ <div class="logo">ÉLÉGANCE</div>
+ <nav>
+  <a href="#home">หน้าแรก</a>
+  <a href="#shop">สินค้า</a>
+  <a href="#about">เกี่ยวกับเรา</a>
+  <a href="#contact">ติดต่อ</a>
+ </nav>
+ <button class="cart-btn" onclick="openCart()">
+  ตะกร้า (<span id="count">0</span>)
+ </button>
 </header>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="hero-small">THE NEW FASHION COLLECTION</div>
-    <h1>Elegance<br>is an Attitude.</h1>
-    <p>
-      Discover timeless fashion pieces that express
-      your personality. Designed for every moment,
-      made to inspire.
-    </p>
-    <button class="main-btn"
-      onclick="document.getElementById('collection').scrollIntoView()">
-      EXPLORE COLLECTION
-    </button>
-  </div>
-</section>
-
-<!-- BRANDS -->
-<section class="brand-section">
-  <div class="section-label">INSPIRED BY ICONIC FASHION</div>
-  <h2>Fashion Icons</h2>
-  <div class="brands">
-    <span>CHANEL</span>
-    <span>DIOR</span>
-    <span>GUCCI</span>
-    <span>PRADA</span>
-    <span>CELINE</span>
-  </div>
-  <p style="font-size:10px;color:#999;margin-top:20px">
-    Independent fashion boutique · Style inspiration only.
-    Not affiliated with the brands displayed.
-  </p>
-</section>
-
-<!-- COLLECTION -->
-<section class="collection" id="collection">
-  <div class="section-head">
-    <div class="section-label">CURATED FOR YOU</div>
-    <h2>Our Collection</h2>
-    <p>Find your own style. Wear your confidence.</p>
-  </div>
-
-  <div class="filter-area">
-    <div class="filters">
-      <button class="filter-btn active" onclick="filterProducts('all',this)">ALL</button>
-      <button class="filter-btn" onclick="filterProducts('tops',this)">TOPS</button>
-      <button class="filter-btn" onclick="filterProducts('dresses',this)">DRESSES</button>
-      <button class="filter-btn" onclick="filterProducts('jackets',this)">JACKETS</button>
-      <button class="filter-btn" onclick="filterProducts('bottoms',this)">BOTTOMS</button>
-    </div>
-
-    <input
-      class="search-box"
-      id="searchInput"
-      placeholder="Search your style..."
-      oninput="searchProducts()">
-  </div>
-
-  <div class="product-grid" id="productGrid"></div>
-</section>
-
-<!-- PROMOTION -->
-<section class="promo" id="new">
-  <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85" alt="Fashion collection">
-  <div class="promo-text">
-    <div class="section-label">SPECIAL COLLECTION</div>
-    <h2>Style That<br>Speaks For You.</h2>
-    <p>
-      Fashion is more than what you wear.
-      It's the way you express yourself.
-      Explore pieces that make every day special.
-    </p>
-    <button class="dark-btn"
-      onclick="document.getElementById('collection').scrollIntoView()">
-      SHOP NOW
-    </button>
-  </div>
-</section>
-
-<!-- BENEFITS -->
-<section class="benefits" id="about">
-  <div>
-    <div class="benefit-icon">✧</div>
-    <h3>Premium Selection</h3>
-    <p>Carefully selected fashion pieces.</p>
-  </div>
-  <div>
-    <div class="benefit-icon">♡</div>
-    <h3>Made for Your Style</h3>
-    <p>Find the look that feels like you.</p>
-  </div>
-  <div>
-    <div class="benefit-icon">✉</div>
-    <h3>Customer Support</h3>
-    <p>Our FashionBot is here to help.</p>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-grid">
-    <div>
-      <div class="footer-logo">ÉLÉGANCE.</div>
-      <p>
-        Your destination for timeless fashion.<br>
-        Discover your style. Define your elegance.
-      </p>
-    </div>
-    <div>
-      <h3>Explore</h3>
-      <p>New Arrivals</p>
-      <p>Our Collection</p>
-      <p>Best Sellers</p>
-    </div>
-    <div>
-      <h3>Customer Care</h3>
-      <p>Contact Us</p>
-      <p>Shipping Information</p>
-      <p>Return Policy</p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    © 2026 ÉLÉGANCE FASHION BOUTIQUE. ALL RIGHTS RESERVED.
-  </div>
-</footer>
-
-<!-- CART -->
-<div class="overlay" id="overlay" onclick="closeCart()"></div>
-
-<div class="cart-panel" id="cartPanel">
-  <div class="cart-header">
-    <h2>Your Shopping Bag</h2>
-    <button class="close-btn" onclick="closeCart()">×</button>
-  </div>
-
-  <div id="cartItems"></div>
-
-  <div class="cart-total">
-    <span>Subtotal</span>
-    <span id="cartTotal">฿0</span>
-  </div>
-
-  <button class="checkout-btn" onclick="checkout()">
-    CONTINUE TO ORDER
-  </button>
-  <p style="font-size:10px;color:#999;margin-top:12px">
-    Demo cart. No payment is processed on this website.
-  </p>
+<div class="hero" id="home">
+ <div>
+  <p>THE NEW COLLECTION</p>
+  <h1>Style that feels<br>like you.</h1>
+  <p>เสื้อผ้าที่เรียบง่าย ใส่ได้ทุกวัน และสะท้อนความเป็นตัวคุณ</p>
+  <a class="gold-btn" href="#shop">เลือกชมสินค้า →</a>
+ </div>
 </div>
 
-<!-- DIALOGFLOW MESSENGER -->
+<section id="shop">
+ <div class="heading">เลือกสไตล์ที่ใช่</div>
+
+ <div class="tools">
+  <input id="search" placeholder="ค้นหาสินค้า..." oninput="showProducts()">
+  <select id="category" onchange="showProducts()">
+   <option value="all">ทุกหมวดหมู่</option>
+   <option value="เสื้อ">เสื้อ</option>
+   <option value="เดรส">เดรส</option>
+   <option value="เสื้อคลุม">เสื้อคลุม</option>
+   <option value="กางเกง / กระโปรง">กางเกง / กระโปรง</option>
+  </select>
+  <select id="sort" onchange="showProducts()">
+   <option value="default">เรียงตามแนะนำ</option>
+   <option value="low">ราคาน้อยไปมาก</option>
+   <option value="high">ราคามากไปน้อย</option>
+  </select>
+ </div>
+
+ <div class="products" id="products"></div>
+</section>
+
+<section>
+ <div class="benefits">
+  <div class="benefit">
+   <h3>✦ Quality</h3>
+   <p>คัดสรรสินค้าอย่างตั้งใจ</p>
+  </div>
+  <div class="benefit">
+   <h3>◇ Easy Shopping</h3>
+   <p>เลือกซื้อสินค้าได้สะดวก</p>
+  </div>
+  <div class="benefit">
+   <h3>♡ Customer Care</h3>
+   <p>พร้อมให้บริการและตอบคำถาม</p>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Fashion">
+ <div>
+  <div class="heading">Less, but lovely.</div>
+  <p>
+   ÉLÉGANCE เชื่อว่าสไตล์ที่ดีไม่จำเป็นต้องซับซ้อน
+   เราคัดเลือกเสื้อผ้าที่เรียบง่าย สวมใส่สบาย
+   และสามารถนำมามิกซ์แอนด์แมตช์ได้หลากหลาย
+   เพื่อให้คุณสนุกกับการแต่งตัวในแบบของตัวเอง
+  </p>
+  <a href="#shop" class="gold-btn">เลือกชมสินค้า</a>
+ </div>
+</section>
+
+<footer id="contact">
+ <h2 class="logo">ÉLÉGANCE</h2>
+ <p>Everyday, Elevated.</p>
+ <p>สอบถามสินค้าได้ผ่านปุ่มแชทมุมขวาล่าง</p>
+ <p>© 2026 ÉLÉGANCE Fashion Store</p>
+</footer>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<div class="drawer" id="drawer">
+ <button class="close" onclick="closeCart()">×</button>
+ <h2>ตะกร้าสินค้า</h2>
+ <div id="cartItems"></div>
+ <div class="total">
+  <span>ยอดรวม</span>
+  <span id="total">฿0</span>
+ </div>
+
+ <div class="checkout">
+  <h3>ข้อมูลจัดส่ง</h3>
+  <input id="customer" placeholder="ชื่อผู้รับ">
+  <input id="phone" placeholder="เบอร์โทรศัพท์">
+  <textarea id="address" placeholder="ที่อยู่จัดส่ง"></textarea>
+  <button class="gold-btn" onclick="checkout()">
+   สรุปรายการสั่งซื้อ
+  </button>
+  <p style="font-size:11px;color:#817c70">
+   ระบบตัวอย่าง ยังไม่มีการชำระเงินจริง
+  </p>
+ </div>
+</div>
+
+<script>
+const productsData=[
+ {id:1,name:"Tweed Jacket",cat:"เสื้อคลุม",price:2590,img:"https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=600&q=85"},
+ {id:2,name:"Soft White Dress",cat:"เดรส",price:1890,img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=85"},
+ {id:3,name:"Everyday Knit Top",cat:"เสื้อ",price:890,img:"https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=85"},
+ {id:4,name:"Classic Blazer",cat:"เสื้อคลุม",price:1990,img:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=85"},
+ {id:5,name:"Linen Blouse",cat:"เสื้อ",price:990,img:"https://images.unsplash.com/photo-1564257577-6a3d1c6f3f8b?auto=format&fit=crop&w=600&q=85"},
+ {id:6,name:"Midnight Dress",cat:"เดรส",price:2290,img:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=600&q=85"},
+ {id:7,name:"Tailored Trousers",cat:"กางเกง / กระโปรง",price:1290,img:"https://images.unsplash.com/photo-1509551388413-e18d0ac5d495?auto=format&fit=crop&w=600&q=85"},
+ {id:8,name:"Cozy Cardigan",cat:"เสื้อคลุม",price:1590,img:"https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=85"},
+ {id:9,name:"Summer Dress",cat:"เดรส",price:1790,img:"https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=600&q=85"},
+ {id:10,name:"Essential Shirt",cat:"เสื้อ",price:1090,img:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&q=85"},
+ {id:11,name:"Minimal Skirt",cat:"กางเกง / กระโปรง",price:1190,img:"https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=85"},
+ {id:12,name:"Longline Coat",cat:"เสื้อคลุม",price:2890,img:"https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=600&q=85"}
+];
+
+let cart={};
+
+function money(n){
+ return "฿"+n.toLocaleString("en-US");
+}
+
+function showProducts(){
+ let q=document.getElementById("search").value.toLowerCase();
+ let cat=document.getElementById("category").value;
+ let sort=document.getElementById("sort").value;
+
+ let list=productsData.filter(p=>
+  p.name.toLowerCase().includes(q)&&
+  (cat==="all"||p.cat===cat)
+ );
+
+ if(sort==="low")list.sort((a,b)=>a.price-b.price);
+ if(sort==="high")list.sort((a,b)=>b.price-a.price);
+
+ document.getElementById("products").innerHTML=
+ list.map(p=>`
+ <div class="product">
+  <img src="${p.img}" alt="${p.name}">
+  <h3>${p.name}</h3>
+  <p>${money(p.price)}</p>
+  <button onclick="addCart(${p.id})">เพิ่มลงตะกร้า</button>
+ </div>
+ `).join("")||"<p>ไม่พบสินค้า</p>";
+}
+
+function addCart(id){
+ cart[id]=(cart[id]||0)+1;
+ updateCart();
+}
+
+function updateCart(){
+ let count=Object.values(cart).reduce((a,b)=>a+b,0);
+ document.getElementById("count").textContent=count;
+
+ let total=0;
+ let html="";
+
+ for(let id in cart){
+  let p=productsData.find(x=>x.id==id);
+  let qty=cart[id];
+  total+=p.price*qty;
+
+  html+=`
+  <div class="cart-item">
+   <img src="${p.img}" alt="${p.name}">
+   <div>
+    <b>${p.name}</b>
+    <p>${money(p.price)}</p>
+    <button onclick="changeQty(${id},-1)">−</button>
+    ${qty}
+    <button onclick="changeQty(${id},1)">+</button>
+    <button onclick="removeItem(${id})">ลบ</button>
+   </div>
+  </div>`;
+ }
+
+ document.getElementById("cartItems").innerHTML=
+ html||"<p>ยังไม่มีสินค้าในตะกร้า</p>";
+
+ document.getElementById("total").textContent=money(total);
+}
+
+function changeQty(id,n){
+ cart[id]=(cart[id]||0)+n;
+ if(cart[id]<=0)delete cart[id];
+ updateCart();
+}
+
+function removeItem(id){
+ delete cart[id];
+ updateCart();
+}
+
+function openCart(){
+ document.getElementById("drawer").classList.add("open");
+ document.getElementById("overlay").classList.add("open");
+}
+
+function closeCart(){
+ document.getElementById("drawer").classList.remove("open");
+ document.getElementById("overlay").classList.remove("open");
+}
+
+function checkout(){
+ let items=Object.entries(cart);
+ if(!items.length){
+  alert("กรุณาเลือกสินค้าก่อนค่ะ");
+  return;
+ }
+
+ let name=document.getElementById("customer").value.trim();
+ let phone=document.getElementById("phone").value.trim();
+ let address=document.getElementById("address").value.trim();
+
+ if(!name||!phone||!address){
+  alert("กรุณากรอกข้อมูลจัดส่งให้ครบค่ะ");
+  return;
+ }
+
+ let total=0;
+ let lines=items.map(([id,qty])=>{
+  let p=productsData.find(x=>x.id==id);
+  total+=p.price*qty;
+  return `${p.name} x ${qty} = ${money(p.price*qty)}`;
+ });
+
+ let message=
+ `รายการสั่งซื้อ ÉLÉGANCE\n`+
+ lines.join("\n")+
+ `\nยอดรวม ${money(total)}`+
+ `\nชื่อ ${name}`+
+ `\nเบอร์โทร ${phone}`+
+ `\nที่อยู่ ${address}`;
+
+ if(navigator.clipboard){
+  navigator.clipboard.writeText(message)
+   .then(()=>alert("คัดลอกรายการสั่งซื้อแล้วค่ะ"))
+   .catch(()=>prompt("คัดลอกรายการนี้",message));
+ }else{
+  prompt("คัดลอกรายการนี้",message);
+ }
+}
+
+showProducts();
+updateCart();
+</script>
+
+<!-- DIALOGFLOW AI CHATBOT -->
 <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
 
 <df-messenger
-  intent="WELCOME"
-  chat-title="FashionBot"
-  agent-id="d7e3b3e2-c8a3-4f54-a516-6ffa2338269f"
-  language-code="th">
+ intent="WELCOME"
+ chat-title="ÉLÉGANCE Assistant"
+ agent-id="d7e3b3e2-c8a3-4f54-a516-6ffa2338269f"
+ language-code="th">
 </df-messenger>
-
-<script>
-/* PRODUCT DATA */
-
-const products = [
-  {
-    id:1, name:"Classic Tweed Jacket",
-    brand:"CHANEL INSPIRED", category:"jackets",
-    price:2590, old:2990, tag:"BEST SELLER",
-    image:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:2, name:"Elegant White Dress",
-    brand:"DIOR INSPIRED", category:"dresses",
-    price:1890, old:2190, tag:"NEW",
-    image:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:3, name:"Luxury Knit Top",
-    brand:"CELINE INSPIRED", category:"tops",
-    price:890, old:1090, tag:"",
-    image:"https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:4, name:"Classic Black Blazer",
-    brand:"PRADA INSPIRED", category:"jackets",
-    price:1990, old:2390, tag:"POPULAR",
-    image:"https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:5, name:"Minimalist Blouse",
-    brand:"GUCCI INSPIRED", category:"tops",
-    price:990, old:1190, tag:"",
-    image:"https://images.unsplash.com/photo-1564257577-0a1c4e9a2c1b?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:6, name:"Premium Black Dress",
-    brand:"DIOR INSPIRED", category:"dresses",
-    price:2290, old:2690, tag:"BEST SELLER",
-    image:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:7, name:"Wide Leg Trousers",
-    brand:"CELINE INSPIRED", category:"bottoms",
-    price:1290, old:1490, tag:"",
-    image:"https://images.unsplash.com/photo-1506629905607-d9a8a1f1a6d9?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:8, name:"Luxury Knit Cardigan",
-    brand:"PRADA INSPIRED", category:"tops",
-    price:1590, old:1890, tag:"NEW",
-    image:"https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:9, name:"Elegant Summer Dress",
-    brand:"DIOR INSPIRED", category:"dresses",
-    price:1790, old:1990, tag:"NEW",
-    image:"https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:10, name:"Chic White Shirt",
-    brand:"CELINE INSPIRED", category:"tops",
-    price:1090, old:1290, tag:"",
-    image:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:11, name:"Modern Mini Skirt",
-    brand:"CHANEL INSPIRED", category:"bottoms",
-    price:1190, old:1390, tag:"",
-    image:"https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id:12, name:"Luxury Fashion Coat",
-    brand:"GUCCI INSPIRED", category:"jackets",
-    price:2890, old:3290, tag:"LIMITED",
-    image:"https://images.unsplash.com/photo-1548624149-f8b4c8a7f7a1?auto=format&fit=crop&w=700&q=85"
-  }
-];
-
-let cart = [];
-let currentCategory = "all";
-
-/* RENDER PRODUCTS */
-
-function renderProducts(list) {
-  const grid = document.getElementById("productGrid");
-
-  if (!list.length) {
-    grid.innerHTML =
-      '<p style="grid-column:1/-1;text-align:center;padding:50px">No products found.</p>';
-    return;
-  }
-
-  grid.innerHTML = list.map(p => `
-    <div class="product-card">
-      <div class="image-wrap">
-        <img class="product-image"
-          src="${p.image}"
-          alt="${p.name}"
-          loading="lazy"
-          onerror="this.src='https://placehold.co/600x750/f3eee7/6d6255?text=Fashion'">
-
-        ${p.tag ? `<span class="tag">${p.tag}</span>` : ""}
-
-        <button class="favorite"
-          onclick="favorite(this)">♡</button>
-      </div>
-
-      <div class="product-info">
-        <div class="product-brand">${p.brand}</div>
-        <div class="product-name">${p.name}</div>
-        <span class="product-price">฿${p.price.toLocaleString("th-TH")}</span>
-        <span class="old-price">฿${p.old.toLocaleString("th-TH")}</span>
-
-        <button class="add-btn" onclick="addToCart(${p.id})">
-          ADD TO BAG +
-        </button>
-      </div>
-    </div>
-  `).join("");
-}
-
-function filterProducts(category, btn) {
-  currentCategory = category;
-
-  document.querySelectorAll(".filter-btn")
-    .forEach(b => b.classList.remove("active"));
-
-  btn.classList.add("active");
-  searchProducts();
-}
-
-function searchProducts() {
-  const keyword = document.getElementById("searchInput")
-    .value.toLowerCase();
-
-  const filtered = products.filter(p => {
-    const matchCategory =
-      currentCategory === "all" ||
-      p.category === currentCategory;
-
-    const matchSearch =
-      p.name.toLowerCase().includes(keyword) ||
-      p.brand.toLowerCase().includes(keyword);
-
-    return matchCategory && matchSearch;
-  });
-
-  renderProducts(filtered);
-}
-
-/* FAVORITE */
-
-function favorite(btn) {
-  btn.textContent = btn.textContent === "♡" ? "♥" : "♡";
-  btn.style.color = btn.textContent === "♥" ? "#b44" : "#222";
-}
-
-/* CART */
-
-function addToCart(id) {
-  const product = products.find(p => p.id === id);
-  const existing = cart.find(item => item.id === id);
-
-  if (existing) {
-    existing.quantity++;
-  } else {
-    cart.push({...product, quantity:1});
-  }
-
-  updateCart();
-  openCart();
-}
-
-function updateCart() {
-  const count = cart.reduce((sum,item) => sum + item.quantity,0);
-  document.getElementById("cartCount").textContent = count;
-
-  const container = document.getElementById("cartItems");
-
-  if (!cart.length) {
-    container.innerHTML =
-      '<p style="text-align:center;padding:40px 0;color:#999;font-size:13px">Your bag is empty ♡</p>';
-  } else {
-    container.innerHTML = cart.map(item => `
-      <div class="cart-item">
-        <img src="${item.image}" alt="${item.name}">
-        <div class="cart-item-info">
-          <p>${item.name}</p>
-          <small>฿${item.price.toLocaleString("th-TH")} × ${item.quantity}</small>
-          <br>
-          <button class="remove-btn" onclick="removeItem(${item.id})">
-            REMOVE
-          </button>
-        </div>
-      </div>
-    `).join("");
-  }
-
-  const total = cart.reduce(
-    (sum,item) => sum + item.price * item.quantity,0
-  );
-
-  document.getElementById("cartTotal").textContent =
-    "฿" + total.toLocaleString("th-TH");
-}
-
-function removeItem(id) {
-  cart = cart.filter(item => item.id !== id);
-  updateCart();
-}
-
-function openCart() {
-  document.getElementById("cartPanel").classList.add("open");
-  document.getElementById("overlay").classList.add("show");
-}
-
-function closeCart() {
-  document.getElementById("cartPanel").classList.remove("open");
-  document.getElementById("overlay").classList.remove("show");
-}
-
-function checkout() {
-  if (!cart.length) {
-    alert("Your shopping bag is empty!");
-    return;
-  }
-
-  const summary = cart.map(item =>
-    `${item.name} x ${item.quantity}`
-  ).join("\n");
-
-  alert(
-    "YOUR ORDER SUMMARY\n\n" +
-    summary +
-    "\n\nกรุณาติดต่อร้านค้าเพื่อยืนยันคำสั่งซื้อค่ะ"
-  );
-}
-
-/* START */
-
-renderProducts(products);
-updateCart();
-</script>
 
 </body>
 </html>
