@@ -5,266 +5,68 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ÉLÉGANCE Fashion Store</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- background:#f7f3ed;
- color:#292720;
- font-family:'Noto Sans Thai',sans-serif;
-}
-.top{
- background:#292720;
- color:white;
- text-align:center;
- padding:10px;
- font-size:12px;
- letter-spacing:2px;
-}
-header{
- background:#fffdfa;
- padding:18px 6%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- border-bottom:1px solid #e9e3d9;
- position:sticky;
- top:0;
- z-index:10;
-}
-.logo{
- font:600 27px 'Playfair Display',serif;
- letter-spacing:4px;
-}
-nav a{
- text-decoration:none;
- color:#292720;
- margin:0 12px;
- font-size:13px;
-}
-button{
- cursor:pointer;
-}
-.cart-btn{
- background:#a88a5b;
- color:white;
- border:0;
- padding:10px 18px;
-}
-.hero{
- min-height:440px;
- margin:25px auto;
- max-width:1200px;
- background:
- linear-gradient(90deg,#292720aa,#29272015),
- url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=85')
- center/cover;
- display:flex;
- align-items:center;
- padding:55px;
- color:white;
-}
-.hero h1{
- font:600 60px 'Playfair Display',serif;
- margin:15px 0;
-}
-.hero p{
- max-width:400px;
- line-height:1.9;
-}
-.gold-btn{
- display:inline-block;
- background:#a88a5b;
- color:white;
- padding:13px 24px;
- text-decoration:none;
- border:0;
-}
-section{
- max-width:1200px;
- margin:65px auto;
- padding:0 20px;
-}
-.heading{
- font:600 35px 'Playfair Display',serif;
- margin-bottom:25px;
-}
-.tools{
- display:flex;
- gap:10px;
- margin-bottom:25px;
- flex-wrap:wrap;
-}
-.tools input,.tools select{
- padding:12px;
- border:1px solid #e3dbcf;
- background:white;
-}
+body{margin:0;background:#f7f3ed;color:#292720;font-family:'Noto Sans Thai',sans-serif}
+.top{background:#292720;color:white;text-align:center;padding:10px;font-size:12px;letter-spacing:2px}
+header{background:#fffdfa;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e9e3d9;position:sticky;top:0;z-index:10}
+.logo{font:600 27px 'Playfair Display',serif;letter-spacing:4px}
+nav a{text-decoration:none;color:#292720;margin:0 12px;font-size:13px}
+button{cursor:pointer}
+.cart-btn{background:#a88a5b;color:white;border:0;padding:10px 18px}
+.hero{min-height:440px;margin:25px auto;max-width:1200px;background:linear-gradient(90deg,#292720aa,#29272015),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=85') center/cover;display:flex;align-items:center;padding:55px;color:white}
+.hero h1{font:600 60px 'Playfair Display',serif;margin:15px 0}
+.hero p{max-width:400px;line-height:1.9}
+.gold-btn{display:inline-block;background:#a88a5b;color:white;padding:13px 24px;text-decoration:none;border:0}
+section{max-width:1200px;margin:65px auto;padding:0 20px}
+.heading{font:600 35px 'Playfair Display',serif;margin-bottom:25px}
+.tools{display:flex;gap:10px;margin-bottom:25px;flex-wrap:wrap}
+.tools input,.tools select{padding:12px;border:1px solid #e3dbcf;background:white}
 .tools input{flex:1;min-width:180px}
-.products{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:22px;
-}
-.product{
- background:#fffdfa;
- padding-bottom:15px;
-}
-.product img{
- width:100%;
- aspect-ratio:3/4;
- object-fit:cover;
-}
-.product h3{
- font-size:14px;
- margin:12px;
-}
-.product p{
- margin:0 12px 12px;
- color:#a88a5b;
- font-weight:600;
-}
-.product button{
- width:calc(100% - 24px);
- margin:0 12px;
- padding:11px;
- background:#292720;
- color:white;
- border:0;
-}
-.product button:hover,.gold-btn:hover{
- background:#806842;
-}
-.benefits{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:15px;
- text-align:center;
-}
-.benefit{
- background:#fffdfa;
- padding:25px;
-}
-.benefit h3{
- font:600 20px 'Playfair Display',serif;
-}
-.about{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:35px;
- align-items:center;
-}
-.about img{
- width:100%;
-}
-.about p{
- color:#817c70;
- line-height:2;
-}
-footer{
- background:#292720;
- color:white;
- padding:40px 7%;
- text-align:center;
- font-size:13px;
-}
-.overlay{
- display:none;
- position:fixed;
- inset:0;
- background:#0008;
- z-index:20;
-}
-.drawer{
- position:fixed;
- right:0;
- top:0;
- width:min(420px,100%);
- height:100%;
- overflow:auto;
- background:#fffdfa;
- z-index:21;
- padding:25px;
- transform:translateX(110%);
- transition:.3s;
-}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.product{background:#fffdfa;padding-bottom:15px}
+.product img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.product h3{font-size:14px;margin:12px}
+.product p{margin:0 12px 12px;color:#a88a5b;font-weight:600}
+.product button{width:calc(100% - 24px);margin:0 12px;padding:11px;background:#292720;color:white;border:0}
+.product button:hover,.gold-btn:hover{background:#806842}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:center}
+.benefit{background:#fffdfa;padding:25px}
+.benefit h3{font:600 20px 'Playfair Display',serif}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about img{width:100%}
+.about p{color:#817c70;line-height:2}
+footer{background:#292720;color:white;padding:40px 7%;text-align:center;font-size:13px}
+.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:20}
+.drawer{position:fixed;right:0;top:0;width:min(420px,100%);height:100%;overflow:auto;background:#fffdfa;z-index:21;padding:25px;transform:translateX(110%);transition:.3s}
 .drawer.open{transform:translateX(0)}
 .overlay.open{display:block}
-.drawer h2{
- font:600 27px 'Playfair Display',serif;
-}
-.close{
- float:right;
- border:0;
- background:none;
- font-size:25px;
-}
-.cart-item{
- display:flex;
- gap:12px;
- padding:15px 0;
- border-bottom:1px solid #eee;
-}
-.cart-item img{
- width:75px;
- height:90px;
- object-fit:cover;
-}
-.cart-item button{
- border:0;
- background:#eee5d8;
- padding:5px 9px;
- margin:5px 3px 0 0;
-}
-.checkout input,.checkout textarea{
- width:100%;
- padding:12px;
- margin:7px 0;
- border:1px solid #ddd;
-}
+.drawer h2{font:600 27px 'Playfair Display',serif}
+.close{float:right;border:0;background:none;font-size:25px}
+.cart-item{display:flex;gap:12px;padding:15px 0;border-bottom:1px solid #eee}
+.cart-item img{width:75px;height:90px;object-fit:cover}
+.cart-item button{border:0;background:#eee5d8;padding:5px 9px;margin:5px 3px 0 0}
+.checkout input,.checkout textarea{width:100%;padding:12px;margin:7px 0;border:1px solid #ddd}
 .checkout textarea{height:80px}
-.checkout button{
- width:100%;
- padding:13px;
- margin-top:10px;
-}
-.total{
- display:flex;
- justify-content:space-between;
- padding:15px 0;
- font-weight:bold;
-}
-df-messenger{
- z-index:1000;
- position:fixed;
- bottom:18px;
- right:18px;
- --df-messenger-button-titlebar-color:#a88a5b;
- --df-messenger-button-titlebar-font-color:white;
- --df-messenger-chat-background-color:#fffdfa;
- --df-messenger-font-color:#292720;
- --df-messenger-send-icon:#a88a5b;
- --df-messenger-user-message:#eee5d8;
-}
+.checkout button{width:100%;padding:13px;margin-top:10px}
+.total{display:flex;justify-content:space-between;padding:15px 0;font-weight:bold}
+df-messenger{z-index:1000;position:fixed;bottom:18px;right:18px;--df-messenger-button-titlebar-color:#a88a5b;--df-messenger-button-titlebar-font-color:white;--df-messenger-chat-background-color:#fffdfa;--df-messenger-font-color:#292720;--df-messenger-send-icon:#a88a5b;--df-messenger-user-message:#eee5d8}
 @media(max-width:800px){
- .products{grid-template-columns:repeat(2,1fr)}
- nav{display:none}
- .hero{margin:12px;min-height:370px;padding:25px}
- .hero h1{font-size:43px}
- .about{grid-template-columns:1fr}
- .benefits{grid-template-columns:1fr}
+.products{grid-template-columns:repeat(2,1fr)}
+nav{display:none}
+.hero{margin:12px;min-height:370px;padding:25px}
+.hero h1{font-size:43px}
+.about{grid-template-columns:1fr}
+.benefits{grid-template-columns:1fr}
 }
 </style>
 </head>
 
 <body>
 
-<div class="top">
-COMPLIMENTARY SHIPPING ON ORDERS OVER ฿2,500
-</div>
+<div class="top">จัดส่งฟรีเมื่อซื้อสินค้าครบ 2,500 บาท</div>
 
 <header>
  <div class="logo">ÉLÉGANCE</div>
@@ -274,9 +76,7 @@ COMPLIMENTARY SHIPPING ON ORDERS OVER ฿2,500
   <a href="#about">เกี่ยวกับเรา</a>
   <a href="#contact">ติดต่อ</a>
  </nav>
- <button class="cart-btn" onclick="openCart()">
-  ตะกร้า (<span id="count">0</span>)
- </button>
+ <button class="cart-btn" onclick="openCart()">ตะกร้า (<span id="count">0</span>)</button>
 </header>
 
 <div class="hero" id="home">
@@ -294,11 +94,13 @@ COMPLIMENTARY SHIPPING ON ORDERS OVER ฿2,500
  <div class="tools">
   <input id="search" placeholder="ค้นหาสินค้า..." oninput="showProducts()">
   <select id="category" onchange="showProducts()">
-   <option value="all">ทุกหมวดหมู่</option>
-   <option value="เสื้อ">เสื้อ</option>
+   <option value="all">สินค้าทั้งหมด</option>
+   <option value="เสื้อยืด">เสื้อยืด</option>
    <option value="เดรส">เดรส</option>
+   <option value="เสื้อเชิ้ต">เสื้อเชิ้ต</option>
+   <option value="กางเกงยีนส์">กางเกงยีนส์</option>
+   <option value="กระโปรง">กระโปรง</option>
    <option value="เสื้อคลุม">เสื้อคลุม</option>
-   <option value="กางเกง / กระโปรง">กางเกง / กระโปรง</option>
   </select>
   <select id="sort" onchange="showProducts()">
    <option value="default">เรียงตามแนะนำ</option>
@@ -328,7 +130,7 @@ COMPLIMENTARY SHIPPING ON ORDERS OVER ฿2,500
 </section>
 
 <section class="about" id="about">
- <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Fashion">
+ <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="แฟชั่น">
  <div>
   <div class="heading">Less, but lovely.</div>
   <p>
@@ -364,29 +166,25 @@ COMPLIMENTARY SHIPPING ON ORDERS OVER ฿2,500
   <input id="customer" placeholder="ชื่อผู้รับ">
   <input id="phone" placeholder="เบอร์โทรศัพท์">
   <textarea id="address" placeholder="ที่อยู่จัดส่ง"></textarea>
-  <button class="gold-btn" onclick="checkout()">
-   สรุปรายการสั่งซื้อ
-  </button>
-  <p style="font-size:11px;color:#817c70">
-   ระบบตัวอย่าง ยังไม่มีการชำระเงินจริง
-  </p>
+  <button class="gold-btn" onclick="checkout()">สรุปรายการสั่งซื้อ</button>
+  <p style="font-size:11px;color:#817c70">ระบบตัวอย่าง ยังไม่มีการชำระเงินจริง</p>
  </div>
 </div>
 
 <script>
 const productsData=[
- {id:1,name:"Tweed Jacket",cat:"เสื้อคลุม",price:2590,img:"https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=600&q=85"},
- {id:2,name:"Soft White Dress",cat:"เดรส",price:1890,img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=85"},
- {id:3,name:"Everyday Knit Top",cat:"เสื้อ",price:890,img:"https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=85"},
- {id:4,name:"Classic Blazer",cat:"เสื้อคลุม",price:1990,img:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=85"},
- {id:5,name:"Linen Blouse",cat:"เสื้อ",price:990,img:"https://images.unsplash.com/photo-1564257577-6a3d1c6f3f8b?auto=format&fit=crop&w=600&q=85"},
- {id:6,name:"Midnight Dress",cat:"เดรส",price:2290,img:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=600&q=85"},
- {id:7,name:"Tailored Trousers",cat:"กางเกง / กระโปรง",price:1290,img:"https://images.unsplash.com/photo-1509551388413-e18d0ac5d495?auto=format&fit=crop&w=600&q=85"},
- {id:8,name:"Cozy Cardigan",cat:"เสื้อคลุม",price:1590,img:"https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=85"},
- {id:9,name:"Summer Dress",cat:"เดรส",price:1790,img:"https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=600&q=85"},
- {id:10,name:"Essential Shirt",cat:"เสื้อ",price:1090,img:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&q=85"},
- {id:11,name:"Minimal Skirt",cat:"กางเกง / กระโปรง",price:1190,img:"https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=85"},
- {id:12,name:"Longline Coat",cat:"เสื้อคลุม",price:2890,img:"https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=600&q=85"}
+ {id:1,name:"เสื้อยืดโอเวอร์ไซซ์",cat:"เสื้อยืด",price:390,img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=85"},
+ {id:2,name:"เดรสสีขาวมินิมอล",cat:"เดรส",price:890,img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=85"},
+ {id:3,name:"เสื้อเชิ้ตแขนยาว",cat:"เสื้อเชิ้ต",price:590,img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=85"},
+ {id:4,name:"กางเกงยีนส์ขายาว",cat:"กางเกงยีนส์",price:790,img:"https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=85"},
+ {id:5,name:"กระโปรงยีนส์",cat:"กระโปรง",price:490,img:"https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=85"},
+ {id:6,name:"เสื้อคลุมคาร์ดิแกน",cat:"เสื้อคลุม",price:690,img:"https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=85"},
+ {id:7,name:"เสื้อยืดลายมินิมอล",cat:"เสื้อยืด",price:350,img:"https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=600&q=85"},
+ {id:8,name:"เดรสลายดอกไม้",cat:"เดรส",price:990,img:"https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=600&q=85"},
+ {id:9,name:"เสื้อเชิ้ตสีขาว",cat:"เสื้อเชิ้ต",price:550,img:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&q=85"},
+ {id:10,name:"กางเกงยีนส์ทรงตรง",cat:"กางเกงยีนส์",price:850,img:"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=85"},
+ {id:11,name:"กระโปรงพลีท",cat:"กระโปรง",price:590,img:"https://images.unsplash.com/photo-1577900232427-18219b9166a0?auto=format&fit=crop&w=600&q=85"},
+ {id:12,name:"เสื้อคลุมเบลเซอร์",cat:"เสื้อคลุม",price:1290,img:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=85"}
 ];
 
 let cart={};
@@ -401,7 +199,7 @@ function showProducts(){
  let sort=document.getElementById("sort").value;
 
  let list=productsData.filter(p=>
-  p.name.toLowerCase().includes(q)&&
+  (p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q))&&
   (cat==="all"||p.cat===cat)
  );
 
@@ -422,6 +220,7 @@ function showProducts(){
 function addCart(id){
  cart[id]=(cart[id]||0)+1;
  updateCart();
+ alert("เพิ่มสินค้าลงตะกร้าแล้ว");
 }
 
 function updateCart(){
@@ -521,9 +320,8 @@ showProducts();
 updateCart();
 </script>
 
-<!-- DIALOGFLOW AI CHATBOT -->
+<!-- DIALOGFLOW CHATBOT -->
 <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
-
 <df-messenger
  intent="WELCOME"
  chat-title="ÉLÉGANCE Assistant"
