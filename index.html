@@ -174,15 +174,15 @@ nav{display:none}
 <script>
 const productsData=[
  {id:1,name:"เสื้อยืดโอเวอร์ไซซ์",cat:"เสื้อยืด",price:390,img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=85"},
- {id:2,name:"เดรสสีขาวมินิมอล",cat:"เดรส",price:890,img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=85"},
+ {id:2,name:"ชุดเดรส",cat:"เดรส",price:890,img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=85"},
  {id:3,name:"เสื้อเชิ้ตแขนยาว",cat:"เสื้อเชิ้ต",price:590,img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=85"},
  {id:4,name:"กางเกงยีนส์ขายาว",cat:"กางเกงยีนส์",price:790,img:"https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=85"},
  {id:5,name:"กระโปรงยีนส์",cat:"กระโปรง",price:490,img:"https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=85"},
  {id:6,name:"เสื้อคลุมคาร์ดิแกน",cat:"เสื้อคลุม",price:690,img:"https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=85"},
  {id:7,name:"เสื้อยืดลายมินิมอล",cat:"เสื้อยืด",price:350,img:"https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=600&q=85"},
- {id:8,name:"เดรสลายดอกไม้",cat:"เดรส",price:990,img:"https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=600&q=85"},
- {id:9,name:"เสื้อเชิ้ตสีขาว",cat:"เสื้อเชิ้ต",price:550,img:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&q=85"},
- {id:10,name:"กางเกงยีนส์ทรงตรง",cat:"กางเกงยีนส์",price:850,img:"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=85"},
+ {id:8,name:"เดรสงานพรอม",cat:"เดรส",price:990,img:"https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=600&q=85"},
+ {id:9,name:"กางเกงยีนส์",cat:"กางเกงยีนส์",price:550,img:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&q=85"},
+ {id:10,name:"กางเกงยีนส์ทรงเอ",cat:"กางเกงยีนส์",price:850,img:"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=85"},
  {id:11,name:"กระโปรงพลีท",cat:"กระโปรง",price:590,img:"https://images.unsplash.com/photo-1577900232427-18219b9166a0?auto=format&fit=crop&w=600&q=85"},
  {id:12,name:"เสื้อคลุมเบลเซอร์",cat:"เสื้อคลุม",price:1290,img:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=85"}
 ];
@@ -309,7 +309,7 @@ function checkout(){
 
  if(navigator.clipboard){
   navigator.clipboard.writeText(message)
-   .then(()=>alert("คัดลอกรายการสั่งซื้อแล้วค่ะ"))
+   .then(()=>alert("คัดลอกรายการสั่งซื้อแล้วค่ะ "))
    .catch(()=>prompt("คัดลอกรายการนี้",message));
  }else{
   prompt("คัดลอกรายการนี้",message);
